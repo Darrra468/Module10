@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="task_3_style.css">
+    <title>WebSocket Чат</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <h1 class="title">WebSocket Чат</h1>
+            <div class="connection-status" id="connectionStatus">
+                <span class="status-indicator" id="statusIndicator"></span>
+                <span class="status-text" id="statusText">Подключение...</span>
+            </div>
+        </header>
+
+        <main class="main">
+            <form class="form-chat form" action="#" novalidate>
+                <div class="input-group">
+                    <input class="form-input input" type="text" name="text" 
+                        placeholder="Введите текст сообщения" 
+                        maxlength="500" 
+                        required
+                        aria-label="Текст сообщения">
+                    <div class="char-counter" id="charCounter">0/500</div>
+                </div>
+
+                <div class="button-group">
+                    <button class="form-btn btn-mess" type="submit" aria-label="Отправить сообщение">
+                        <span class="btn-text">Отправить</span>
+                        <span class="btn-icon">📤</span>
+                    </button>
+                    <button class="form-btn geo-location btn-geo" type="button" aria-label="Отправить геолокацию">
+                        <span class="btn-text">Гео-локация</span>
+                        <span class="btn-icon">📍</span>
+                    </button>
+                    <button class="form-btn btn-reconnect" type="button" aria-label="Переподключиться к серверу">
+                        <span class="btn-text">Заново</span>
+                        <span class="btn-icon">🔄</span>
+                    </button>
+                </div>
+            </form>
+
+            <div class="wrapper-chat" role="log" aria-label="История сообщений">
+                <div class="user-messages" id="userMessages"></div>
+                <div class="server-messages" id="clearMessages" role="button" tabindex="0" aria-label="Очистить все сообщения">
+                    🗑️ Удалить все сообщения
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <p class="footer__text">Сделано в рамках практического задания</p>
+                <div class="footer__copyright">
+                    Дарья Петренко
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="task_3.js"></script>
+</body>
+
+</html>

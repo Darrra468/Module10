@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="task_2_style.css">
+    <title>Размеры экрана</title>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Информация о размерах экрана</h1>
+            <p class="subtitle">Нажмите кнопку ниже, чтобы узнать размеры вашего экрана и окна браузера</p>
+        </header>
+
+        <main class="main">
+            <button class="btn j-btn-test" aria-label="Показать размеры экрана">
+                <span class="btn-text">Показать размеры экрана</span>
+                <span class="btn-icon">📱</span>
+            </button>
+
+            <div class="info-display" id="screenInfo" style="display: none;">
+                <h2>Информация о размерах:</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <h3>Размер экрана</h3>
+                        <p id="screenSize">-</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Размер окна браузера</h3>
+                        <p id="windowSize">-</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Размер окна без прокрутки</h3>
+                        <p id="clientSize">-</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Размер веб-страницы</h3>
+                        <p id="pageSize">-</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <p class="footer__text">Сделано в рамках практического задания</p>
+                <div class="footer__copyright">
+                    Петренко Дарья
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="task_2.js"></script>
+</body>
+
+</html>
